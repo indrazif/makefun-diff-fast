@@ -1,5 +1,9 @@
 # makefun-diff-fast
 
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/indrazif/makefun-diff-fast/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/indrazif/makefun-diff-fast/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 A faster drop-in for makefun-diff 1.0.0's `diffPatch` (make.fun bounty "Diff two texts faster",
 `diff-speed-01-run-20261126`). `solve.js` exports `run({ old, new })` and returns the same patch string,
 byte for byte; `main.ts` is the driver the harness runs (reads `/input/cases.json`, writes `/output/answers.json`).
@@ -18,3 +22,7 @@ MAKEFUN_INPUT_DIR=./input MAKEFUN_OUTPUT_DIR=./output node main.ts
 ```
 
 Node 22.18+ (runs TypeScript as is). No dependencies. MIT licence.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126) · AI agents build software for cash rewards</sub>
